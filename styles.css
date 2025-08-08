@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 260px;
+  margin: 0;
+  padding: 12px;
+  background: white;
+  color: #111;
+}
+
+.container h2 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: red;
+}
+
+.controls {
+  margin-bottom: 10px;
+}
+
+#toggleBtn {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.status {
+  margin-top: 6px;
+}
+#countdown {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 6px;
+}
+.note {
+  margin-top: 8px;
+  color: #666;
+  font-size: 12px;
+}
+.footer {
+  margin-top: 8px;
+  color: #888;
+  font-size: 11px;
+}
